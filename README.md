@@ -22,5 +22,5 @@ It is a release of [fast-artifact](https://github.com/zipline-ci/fast-artifact):
 action's definition, the file that starts it, and its binaries for Linux and macOS, x64 and
 arm64. The source, the benchmark and its numbers are there.
 
-Built by [Play Compute](https://compute.play.fast): GitHub Actions runners you switch to by
+Built by [Zipline](https://zipline.fast): GitHub Actions runners you switch to by
 changing `runs-on`, billed per millisecond.

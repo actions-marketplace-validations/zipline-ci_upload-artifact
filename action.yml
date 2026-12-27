@@ -1,6 +1,6 @@
 name: 'fast-artifact upload'
 description: 'Upload a build artifact like actions/upload-artifact v7.0.2, compressed on every core'
-author: 'Play'
+author: 'Zipline'
 branding:
   icon: 'upload-cloud'
   color: 'blue'
